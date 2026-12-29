@@ -1,7 +1,7 @@
 import { sql, type SQL } from "drizzle-orm";
 import { db } from "@/db";
 import { COMPONENT_TYPES } from "./compat";
-import { demoProductImage, isGeneratedProductImage, withDemoProductImage } from "./demo-product-images";
+import { demoProductImage, isGeneratedProductImage, sampleProductImage, withDemoProductImage } from "./demo-product-images";
 
 export async function q<T = Record<string, unknown>>(query: SQL): Promise<T[]> {
   const r = await db.execute(query);
@@ -193,9 +193,12 @@ export async function getProductBySlug(slug: string) {
       sql`select ${CARD_COLS} ${FROM_BASE} where p.deleted_at is null and p.status='published' and p.category_id=${p.category_id}::uuid and p.id<>${p.id}::uuid order by p.sold_count desc limit 4`,
     ),
   ]);
+  const sampleImage = sampleProductImage(p.sku);
   const product = withDemoProductImage(p);
   const displayImages =
-    images.length === 0 || images.every((image) => isGeneratedProductImage(image.image_url))
+    sampleImage
+      ? [{ image_url: sampleImage, alt_text: `Illustrative ${p.category ?? "hardware"} image; not the exact product model` }]
+      : images.length === 0 || images.every((image) => isGeneratedProductImage(image.image_url))
       ? product.image
         ? [{ image_url: product.image, alt_text: `Illustrative ${product.category ?? "hardware"} photo; not the exact product model` }]
         : images

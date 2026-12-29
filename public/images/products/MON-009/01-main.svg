@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Illustrative gaming monitor">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e8ecf1"/></linearGradient><linearGradient id="screen" x2="1" y2="1"><stop stop-color="#164e8a"/><stop offset=".55" stop-color="#00b4ff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/><ellipse cx="600" cy="940" rx="330" ry="42" fill="#0b1220" opacity=".12"/>
+  <rect x="230" y="290" width="740" height="465" rx="30" fill="#111a28" stroke="#263247" stroke-width="18"/>
+  <rect x="265" y="325" width="670" height="395" rx="12" fill="url(#screen)"/>
+  <path d="M275 700l190-190 100 90 145-170 220 270z" fill="#15314e" opacity=".72"/><circle cx="746" cy="420" r="45" fill="#f3f6f9" opacity=".65"/>
+  <path d="M555 755h90v118h-90z" fill="#344158"/><path d="M430 870h340l70 38H360z" fill="#202b3c"/>
+</svg>

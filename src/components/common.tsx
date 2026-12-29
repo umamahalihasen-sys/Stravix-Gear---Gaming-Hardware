@@ -27,6 +27,7 @@ import {
 } from "lucide-react";
 import { lkr, discountPct, label } from "@/lib/utils";
 import type { ProductCard as PC } from "@/lib/catalog";
+import { sampleProductImage } from "@/lib/demo-product-images";
 import { AddToCart, WishlistButton, CompareToggle, SafeImage } from "./client";
 
 export function iconFor(slug = "") {
@@ -168,8 +169,8 @@ export function Rating({ value, count, size = 13 }: { value: number; count?: num
 
 export function ProductCard({ p, wished = false, layout = "grid", animationDelay = 0 }: { p: PC; wished?: boolean; layout?: "grid" | "list"; animationDelay?: number }) {
   const disc = discountPct(p.price, p.original_price);
-  const imageAlt = p.image?.startsWith("https://images.unsplash.com/")
-    ? `Representative ${p.category?.toLowerCase() ?? "hardware"} image`
+  const imageAlt = sampleProductImage(p.sku) || p.image?.startsWith("https://images.unsplash.com/")
+    ? `Illustrative ${p.category?.toLowerCase() ?? "hardware"} image; not the exact product model`
     : p.name;
   const badges = (
     <>

@@ -23,6 +23,81 @@ const PHOTOS: Record<string, string[]> = {
   cables: ["photo-1473831818960-c89731aabc3e", "photo-1639675960002-2f414c58ed79"],
 };
 
+// Keep the curated sample catalogue explicit: category-level hashing can select unrelated art.
+export const SAMPLE_PRODUCT_IMAGES: Record<string, string> = {
+  "CPU-001": "/images/products/CPU-001/01-main.svg",
+  "CPU-002": "/images/products/CPU-002/01-main.svg",
+  "CPU-003": "/images/products/CPU-003/01-main.svg",
+  "CPU-004": "/images/products/CPU-004/01-main.svg",
+  "CPU-005": "/images/products/CPU-005/01-main.svg",
+  "CPU-006": "/images/products/CPU-006/01-main.svg",
+  "GPU-001": "/images/products/GPU-001/01-main.svg",
+  "GPU-002": "/images/products/GPU-002/01-main.svg",
+  "GPU-003": "/images/products/GPU-003/01-main.svg",
+  "GPU-004": "/images/products/GPU-004/01-main.svg",
+  "GPU-005": "/images/products/GPU-005/01-main.svg",
+  "GPU-006": "/images/products/GPU-006/01-main.svg",
+  "MB-001": "/images/products/MB-001/01-main.svg",
+  "MB-002": "/images/products/MB-002/01-main.svg",
+  "MB-003": "/images/products/MB-003/01-main.svg",
+  "MB-004": "/images/products/MB-004/01-main.svg",
+  "MB-005": "/images/products/MB-005/01-main.svg",
+  "RAM-001": "/images/products/RAM-001/01-main.svg",
+  "RAM-002": "/images/products/RAM-002/01-main.svg",
+  "RAM-003": "/images/products/RAM-003/01-main.svg",
+  "RAM-004": "/images/products/RAM-004/01-main.svg",
+  "RAM-005": "/images/products/RAM-005/01-main.svg",
+  "SSD-001": "/images/products/SSD-001/01-main.svg",
+  "SSD-002": "/images/products/SSD-002/01-main.svg",
+  "SSD-003": "/images/products/SSD-003/01-main.svg",
+  "SSD-004": "/images/products/SSD-004/01-main.svg",
+  "HDD-001": "/images/products/HDD-001/01-main.svg",
+  "EXT-001": "/images/products/EXT-001/01-main.svg",
+  "PSU-001": "/images/products/PSU-001/01-main.svg",
+  "PSU-002": "/images/products/PSU-002/01-main.svg",
+  "PSU-003": "/images/products/PSU-003/01-main.svg",
+  "PSU-004": "/images/products/PSU-004/01-main.svg",
+  "PSU-005": "/images/products/PSU-005/01-main.svg",
+  "CASE-001": "/images/products/CASE-001/01-main.svg",
+  "CASE-002": "/images/products/CASE-002/01-main.svg",
+  "CASE-003": "/images/products/CASE-003/01-main.svg",
+  "CASE-004": "/images/products/CASE-004/01-main.svg",
+  "CASE-005": "/images/products/CASE-005/01-main.svg",
+  "COOL-001": "/images/products/COOL-001/01-main.svg",
+  "COOL-002": "/images/products/COOL-002/01-main.svg",
+  "COOL-003": "/images/products/COOL-003/01-main.svg",
+  "FAN-001": "/images/products/FAN-001/01-main.svg",
+  "FAN-002": "/images/products/FAN-002/01-main.svg",
+  "MON-001": "/images/products/MON-001/01-main.svg",
+  "MON-002": "/images/products/MON-002/01-main.svg",
+  "MON-003": "/images/products/MON-003/01-main.svg",
+  "MON-004": "/images/products/MON-004/01-main.svg",
+  "PER-001": "/images/products/PER-001/01-main.svg",
+  "PER-002": "/images/products/PER-002/01-main.svg",
+  "PER-003": "/images/products/PER-003/01-main.svg",
+  "PER-004": "/images/products/PER-004/01-main.svg",
+  "PER-005": "/images/products/PER-005/01-main.svg",
+  "NET-001": "/images/products/NET-001/01-main.svg",
+  "NET-002": "/images/products/NET-002/01-main.svg",
+  "NET-003": "/images/products/NET-003/01-main.svg",
+  "NET-004": "/images/products/NET-004/01-main.svg",
+  "SYS-001": "/images/products/SYS-001/01-main.svg",
+  "PER-010": "/images/products/PER-010/01-main.svg",
+  "PER-013": "/images/products/PER-013/01-main.svg",
+  "PER-014": "/images/products/PER-014/01-main.svg",
+  "STR-001": "/images/products/STR-001/01-main.svg",
+  "STR-002": "/images/products/STR-002/01-main.svg",
+  "UPS-001": "/images/products/UPS-001/01-main.svg",
+  "UPS-002": "/images/products/UPS-002/01-main.svg",
+  "CAB-001": "/images/products/CAB-001/01-main.svg",
+  "MON-009": "/images/products/MON-009/01-main.svg",
+  "GPU-NEW-5080-FE": "/images/products/GPU-NEW-5080-FE/01-main.svg",
+};
+
+export function sampleProductImage(sku: string): string | null {
+  return SAMPLE_PRODUCT_IMAGES[sku] ?? null;
+}
+
 function photoGroup(categorySlug: string): string {
   if (/^(graphics-cards|nvidia-geforce|amd-radeon)$/.test(categorySlug)) return "graphics";
   if (/^(processors|intel-core|amd-ryzen)$/.test(categorySlug)) return "processors";
@@ -47,6 +122,8 @@ function photoGroup(categorySlug: string): string {
 }
 
 export function demoProductImage(sku: string, categorySlug: string | null): string | null {
+  const mappedImage = sampleProductImage(sku);
+  if (mappedImage) return mappedImage;
   if (!categorySlug) return null;
   const photos = PHOTOS[photoGroup(categorySlug)];
   let hash = 0;
@@ -56,6 +133,8 @@ export function demoProductImage(sku: string, categorySlug: string | null): stri
 }
 
 export function withDemoProductImage<T extends { sku: string; category_slug: string | null; image: string | null }>(product: T): T {
+  const mappedImage = sampleProductImage(product.sku);
+  if (mappedImage) return { ...product, image: mappedImage };
   if (product.image && !product.image.startsWith("/images/products/")) return product;
   const image = demoProductImage(product.sku, product.category_slug);
   return image ? { ...product, image } : product;

@@ -44,6 +44,7 @@
   "headsets": "PER-016",
   "speakers": "PER-004",
   "mouse-pads": "PER-005",
+  "gaming-accessories": "PER-005",
   "controllers": "PER-013",
   "gaming-chairs": "PER-015",
   "peripherals": "PER-002",
@@ -56,5 +57,8 @@
   "office-pcs": "SYS-002",
   "workstations": "SYS-003",
   "mini-pcs": "SYS-004",
-  "complete-systems": "SYS-009"
+  "complete-systems": "SYS-009",
+  "streaming-equipment": "STR-001",
+  "ups-surge-protectors": "UPS-001",
+  "cables-adapters": "CAB-001"
 }

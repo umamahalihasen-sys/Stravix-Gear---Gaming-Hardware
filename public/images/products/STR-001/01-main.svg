@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Illustrative streaming control deck">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e8ecf1"/></linearGradient>
+    <linearGradient id="body" x2="1" y2="1"><stop stop-color="#46536a"/><stop offset="1" stop-color="#141c2a"/></linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <ellipse cx="600" cy="930" rx="310" ry="48" fill="#0b1220" opacity=".12"/>
+  <g transform="rotate(-8 600 590)">
+    <rect x="320" y="310" width="560" height="550" rx="52" fill="url(#body)" stroke="#0b1220" stroke-width="12"/>
+    <rect x="370" y="360" width="460" height="66" rx="14" fill="#0b1220"/>
+    <rect x="392" y="381" width="210" height="18" rx="9" fill="#00b4ff"/>
+    <g fill="#202c40" stroke="#71819c" stroke-width="5">
+      <rect x="375" y="465" width="138" height="138" rx="22"/><rect x="531" y="465" width="138" height="138" rx="22"/><rect x="687" y="465" width="138" height="138" rx="22"/>
+      <rect x="375" y="625" width="138" height="138" rx="22"/><rect x="531" y="625" width="138" height="138" rx="22"/><rect x="687" y="625" width="138" height="138" rx="22"/>
+    </g>
+    <g fill="#00b4ff" opacity=".8"><circle cx="444" cy="534" r="20"/><circle cx="600" cy="534" r="20"/><circle cx="756" cy="534" r="20"/><circle cx="444" cy="694" r="20"/><circle cx="600" cy="694" r="20"/><circle cx="756" cy="694" r="20"/></g>
+  </g>
+</svg>

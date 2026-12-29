@@ -93,6 +93,7 @@ export const CAT_IMG: Record<string, string[]> = {
   headsets: repPaths("headsets") ?? [catHero("peripherals")],
   speakers: repPaths("speakers") ?? [catHero("peripherals")],
   "mouse-pads": repPaths("mouse-pads") ?? [catHero("peripherals")],
+  "gaming-accessories": repPaths("gaming-accessories") ?? repPaths("mouse-pads") ?? [catHero("peripherals")],
   controllers: [catHero("controllers")],
   "gaming-chairs": [catHero("gaming-chairs")],
 
@@ -107,6 +108,10 @@ export const CAT_IMG: Record<string, string[]> = {
   "office-pcs": repPaths("office-pcs") ?? [catHero("complete-systems")],
   workstations: repPaths("workstations") ?? [catHero("complete-systems")],
   "mini-pcs": repPaths("mini-pcs") ?? [catHero("complete-systems")],
+
+  "streaming-equipment": repPaths("streaming-equipment") ?? [catHero("peripherals")],
+  "ups-surge-protectors": repPaths("ups-surge-protectors") ?? [catHero("power-supplies")],
+  "cables-adapters": repPaths("cables-adapters") ?? [catHero("networking")],
 };
 
 /** Four local gallery paths per SKU from the generated manifest. */
