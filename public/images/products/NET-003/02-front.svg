@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="TP-Link EAP225 AC1350 Ceiling Mount Access Point">
+<defs><linearGradient id="bgg4203" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F2F4F7"/><stop offset="100%" stop-color="#E4E8EE"/></linearGradient>
+<radialGradient id="rg4204" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.28"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<radialGradient id="rg4205" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.32"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<filter id="shadow4206" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+<linearGradient id="lg4207" x1="0.587" y1="0.008" x2="0.413" y2="0.992"><stop offset="0%" stop-color="#F6F7F9" stop-opacity="1"/><stop offset="50%" stop-color="#F2F4F7" stop-opacity="1"/><stop offset="100%" stop-color="#B5B7B9" stop-opacity="1"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#bgg4203)"/>
+<ellipse cx="600" cy="940" rx="230.0" ry="40.0" fill="url(#rg4205)" filter="url(#shadow4206)"/>
+<g transform="translate(600 600) scale(1.0) skewY(0) translate(-600 -600)"><rect x="470.0" y="570.0" width="260" height="60" rx="28" fill="url(#lg4207)" stroke="#797A7B" stroke-width="2"/><circle cx="600" cy="600" r="20" fill="none" stroke="#4ACBD6" stroke-width="2" opacity="0.5"/><circle cx="600" cy="600" r="8" fill="#4ACBD6"/></g>
+</svg>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="372.0 252.0 600.0 600.0" role="img" aria-label="Kingston NV2 500GB NVMe SSD">
+<defs><linearGradient id="bgg5311" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F2F4F7"/><stop offset="100%" stop-color="#E4E8EE"/></linearGradient>
+<radialGradient id="rg5312" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.28"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<radialGradient id="rg5313" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.32"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<filter id="shadow5314" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+<linearGradient id="lg5315" x1="0.587" y1="0.008" x2="0.413" y2="0.992"><stop offset="0%" stop-color="#60646E" stop-opacity="1"/><stop offset="50%" stop-color="#0B1220" stop-opacity="1"/><stop offset="100%" stop-color="#080D18" stop-opacity="1"/></linearGradient>
+<linearGradient id="lg5316" x1="0.587" y1="0.008" x2="0.413" y2="0.992"><stop offset="0%" stop-color="#C4ABD1" stop-opacity="1"/><stop offset="28%" stop-color="#824D9D" stop-opacity="1"/><stop offset="55%" stop-color="#62297E" stop-opacity="1"/><stop offset="80%" stop-color="#411B54" stop-opacity="1"/><stop offset="100%" stop-color="#31143E" stop-opacity="1"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#bgg5311)"/>
+<ellipse cx="600" cy="940" rx="310.5" ry="54.0" fill="url(#rg5313)" filter="url(#shadow5314)"/>
+<g transform="translate(600 600) scale(1.35) skewY(-2) translate(-600 -600)"><rect x="430.0" y="560.0" width="340" height="80" rx="6" fill="url(#lg5315)" stroke="#050910" stroke-width="2"/><rect x="457.2" y="550.0" width="170.0" height="100" rx="6" fill="url(#lg5316)" stroke="#361746" stroke-width="2"/><rect x="651.0" y="570.0" width="38" height="60" fill="#1B1F27" rx="3"/><rect x="696.0" y="570.0" width="38" height="60" fill="#1B1F27" rx="3"/><path d="M 430.0 584.0 l -16 6 l 0 32.0 l 16 6 z" fill="#C9A227"/><defs><linearGradient id="hl5317" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="55%" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs><rect x="430.0" y="560.0" width="340" height="80" rx="6" fill="url(#hl5317)"/></g>
+</svg>

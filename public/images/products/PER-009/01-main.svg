@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Razer Kraken V3 X Gaming Headset">
+<defs><linearGradient id="bgg4518" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F2F4F7"/><stop offset="100%" stop-color="#E4E8EE"/></linearGradient>
+<radialGradient id="rg4519" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.28"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<radialGradient id="rg4520" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.32"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<filter id="shadow4521" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+<linearGradient id="lg4522" x1="0.587" y1="0.008" x2="0.413" y2="0.992"><stop offset="0%" stop-color="#6A6D72" stop-opacity="1"/><stop offset="50%" stop-color="#1B1F27" stop-opacity="1"/><stop offset="100%" stop-color="#14171D" stop-opacity="1"/></linearGradient>
+<linearGradient id="lg4523" x1="0.587" y1="0.008" x2="0.413" y2="0.992"><stop offset="0%" stop-color="#6A6D72" stop-opacity="1"/><stop offset="50%" stop-color="#1B1F27" stop-opacity="1"/><stop offset="100%" stop-color="#14171D" stop-opacity="1"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#bgg4518)"/>
+<ellipse cx="600" cy="940" rx="211.60000000000002" ry="36.800000000000004" fill="url(#rg4520)" filter="url(#shadow4521)"/>
+<g transform="translate(600 600) scale(0.92) skewY(-3) translate(-600 -600)"><path d="M 420.0 600.0 Q 600 370.0 780.0 600.0" stroke="#1B1F27" stroke-width="26" fill="none" stroke-linecap="round"/><path d="M 420.0 600.0 Q 600 370.0 780.0 600.0" stroke="#44D62C" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.8"/><rect x="390.0" y="562.0" width="92.4" height="190.0" rx="30" fill="url(#lg4522)" stroke="#0D0F13" stroke-width="2"/><rect x="717.6" y="562.0" width="92.4" height="190.0" rx="30" fill="url(#lg4523)" stroke="#0D0F13" stroke-width="2"/><ellipse cx="436.2" cy="657.0" rx="33.6" ry="68.39999999999999" fill="#2A2F3A"/><ellipse cx="763.8" cy="657.0" rx="33.6" ry="68.39999999999999" fill="#2A2F3A"/><circle cx="436.2" cy="581.0" r="10" fill="#44D62C"/><circle cx="763.8" cy="581.0" r="10" fill="#44D62C"/></g>
+</svg>

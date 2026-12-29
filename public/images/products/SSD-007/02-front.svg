@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Samsung 870 EVO 1TB SATA SSD">
+<defs><linearGradient id="bgg5381" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F2F4F7"/><stop offset="100%" stop-color="#E4E8EE"/></linearGradient>
+<radialGradient id="rg5382" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.28"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<radialGradient id="rg5383" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.32"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<filter id="shadow5384" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+<linearGradient id="lg5385" x1="0.587" y1="0.008" x2="0.413" y2="0.992"><stop offset="0%" stop-color="#A3A5A8" stop-opacity="1"/><stop offset="28%" stop-color="#3D4047" stop-opacity="1"/><stop offset="55%" stop-color="#181B23" stop-opacity="1"/><stop offset="80%" stop-color="#101217" stop-opacity="1"/><stop offset="100%" stop-color="#0C0D11" stop-opacity="1"/></linearGradient>
+<linearGradient id="lg5386" x1="0.500" y1="0.000" x2="0.500" y2="1.000"><stop offset="0%" stop-color="#6673C1" stop-opacity="1"/><stop offset="50%" stop-color="#1428A0" stop-opacity="1"/><stop offset="100%" stop-color="#0F1E78" stop-opacity="1"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#bgg5381)"/>
+<ellipse cx="600" cy="940" rx="230.0" ry="40.0" fill="url(#rg5383)" filter="url(#shadow5384)"/>
+<g transform="translate(600 600) scale(1.0) skewY(0) translate(-600 -600)"><rect x="450.0" y="490.0" width="300" height="220" rx="10" fill="url(#lg5385)" stroke="#0D0F13" stroke-width="2"/><rect x="480.0" y="529.6" width="240.0" height="110.0" rx="6" fill="url(#lg5386)" stroke="#0A1450" stroke-width="2"/><rect x="495.0" y="545.0" width="180.0" height="17.6" fill="#FFFFFF" opacity="0.85"/><rect x="480.0" y="696.0" width="75.0" height="10" fill="#0B1220"/><rect x="585.0" y="696.0" width="75.0" height="10" fill="#0B1220"/><defs><linearGradient id="hl5387" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.3"/><stop offset="55%" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs><rect x="450.0" y="490.0" width="300" height="220" rx="10" fill="url(#hl5387)"/></g>
+</svg>

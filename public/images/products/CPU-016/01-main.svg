@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="AMD Ryzen 9 9950X3D 16-Core Gaming Processor">
+  <defs>
+    <linearGradient id="studio" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F5F7FA"/>
+      <stop offset="100%" stop-color="#E8ECF1"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0B1220" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#0B1220" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#studio)"/>
+  <ellipse cx="600" cy="900" rx="220" ry="42" fill="url(#shadow)" filter="url(#softBlur)"/>
+  <g transform="translate(600 540) scale(1) translate(-600 -560)">
+    <path d="M380 380 h440 v440 H380 z" fill="#1A2332" stroke="#0B1220" stroke-width="2.5" stroke-linejoin="round"/>
+           <path d="M420 420 h360 v360 H420 z" fill="#2A3548"/>
+           <path d="M540 540 h120 v120 H540 z" fill="#00B4FF" opacity="0.85"/>
+           <path d="M400 360 h20 v20 H400 z M400 820 h20 v20 H400 z" fill="#2A3548"/><path d="M450 360 h20 v20 H450 z M450 820 h20 v20 H450 z" fill="#2A3548"/><path d="M500 360 h20 v20 H500 z M500 820 h20 v20 H500 z" fill="#2A3548"/><path d="M550 360 h20 v20 H550 z M550 820 h20 v20 H550 z" fill="#2A3548"/><path d="M600 360 h20 v20 H600 z M600 820 h20 v20 H600 z" fill="#2A3548"/><path d="M650 360 h20 v20 H650 z M650 820 h20 v20 H650 z" fill="#2A3548"/><path d="M700 360 h20 v20 H700 z M700 820 h20 v20 H700 z" fill="#2A3548"/><path d="M750 360 h20 v20 H750 z M750 820 h20 v20 H750 z" fill="#2A3548"/>
+           <path d="M360 400 h20 v20 H360 z M820 400 h20 v20 H820 z" fill="#2A3548"/><path d="M360 450 h20 v20 H360 z M820 450 h20 v20 H820 z" fill="#2A3548"/><path d="M360 500 h20 v20 H360 z M820 500 h20 v20 H820 z" fill="#2A3548"/><path d="M360 550 h20 v20 H360 z M820 550 h20 v20 H820 z" fill="#2A3548"/><path d="M360 600 h20 v20 H360 z M820 600 h20 v20 H820 z" fill="#2A3548"/><path d="M360 650 h20 v20 H360 z M820 650 h20 v20 H820 z" fill="#2A3548"/><path d="M360 700 h20 v20 H360 z M820 700 h20 v20 H820 z" fill="#2A3548"/><path d="M360 750 h20 v20 H360 z M820 750 h20 v20 H820 z" fill="#2A3548"/>
+  </g>
+  <rect x="48" y="48" width="8" height="64" fill="#00B4FF"/>
+  <text x="72" y="78" fill="#0B1220" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" letter-spacing="3">AMD</text>
+  <text x="72" y="118" fill="#0B1220" font-family="Segoe UI, system-ui, sans-serif" font-size="26" font-weight="600">AMD Ryzen 9 9950X3D 16-Core Gaming Processor</text>
+  <text x="72" y="152" fill="#8A93A5" font-family="Segoe UI, system-ui, sans-serif" font-size="18" letter-spacing="1.5">CPU-016 · Main</text>
+  <text x="1120" y="1148" text-anchor="end" fill="#8A93A5" font-family="Segoe UI, system-ui, sans-serif" font-size="14" letter-spacing="2">STRAVIX GEAR</text>
+</svg>

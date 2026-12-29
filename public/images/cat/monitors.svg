@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Monitors">
+  <defs>
+    <linearGradient id="studio" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F3F6F9"/>
+      <stop offset="100%" stop-color="#E8ECF1"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0B1220" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#studio)"/>
+  <ellipse cx="600" cy="920" rx="240" ry="44" fill="url(#shadow)"/>
+  <g transform="translate(600 540) scale(1.05) translate(-600 -560)"><path d="M260 300 h680 v420 H260 z" fill="#1A2332" stroke="#0B1220" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M300 340 h600 v340 H300 z" fill="#2A3548"/><path d="M320 360 h560 v300 H320 z" fill="#00B4FF" opacity="0.85"/>
+        <path d="M540 720 h120 v80 H540 z" fill="#2A3548"/><path d="M420 800 h360 v40 H420 z" fill="#1A2332" stroke="#0B1220" stroke-width="2.5" stroke-linejoin="round"/></g>
+  <rect x="48" y="48" width="8" height="72" fill="#00B4FF"/>
+  <text x="72" y="86" fill="#0B1220" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700">Monitors</text>
+  <text x="72" y="128" fill="#8A93A5" font-family="Segoe UI, system-ui, sans-serif" font-size="18" letter-spacing="2">STRAVIX GEAR · CATALOGUE</text>
+</svg>

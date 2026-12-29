@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Computer Cases">
+  <defs>
+    <linearGradient id="studio" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F3F6F9"/>
+      <stop offset="100%" stop-color="#E8ECF1"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0B1220" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#studio)"/>
+  <ellipse cx="600" cy="920" rx="240" ry="44" fill="url(#shadow)"/>
+  <g transform="translate(600 540) scale(1.05) translate(-600 -560)"><path d="M380 240 h440 v720 H380 z" fill="#1A2332" stroke="#0B1220" stroke-width="2.5" stroke-linejoin="round"/>
+           <path d="M410 280 h380 v120 H410 z" fill="#2A3548"/><path d="M470 320 h120 v40 H470 z" fill="#00B4FF" opacity="0.85"/>
+           <path d="M420 440 h120 v320 H420 z" fill="#2A3548"/><path d="M580 440 h200 v80 H580 z" fill="#2A3548"/><path d="M580 560 h200 v200 H580 z" fill="#2A3548"/>
+           <line x1="600" y1="480" x2="760" y2="480" stroke="#4A90B8" stroke-width="2" opacity="0.55"/></g>
+  <rect x="48" y="48" width="8" height="72" fill="#00B4FF"/>
+  <text x="72" y="86" fill="#0B1220" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700">Computer Cases</text>
+  <text x="72" y="128" fill="#8A93A5" font-family="Segoe UI, system-ui, sans-serif" font-size="18" letter-spacing="2">STRAVIX GEAR · CATALOGUE</text>
+</svg>

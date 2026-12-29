@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="ASUS TUF Gaming Radeon RX 9070 XT 16GB">
+  <defs>
+    <linearGradient id="studio" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F5F7FA"/>
+      <stop offset="100%" stop-color="#E8ECF1"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0B1220" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#0B1220" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#studio)"/>
+  <ellipse cx="600" cy="900" rx="120" ry="28" fill="url(#shadow)" filter="url(#softBlur)"/>
+  <g transform="translate(640 545) scale(0.95) translate(-600 -560)">
+    <path d="M300 480 h600 v160 H300 z" fill="#1A2332" stroke="#0B1220" stroke-width="2.5" stroke-linejoin="round"/><path d="M320 500 h200 v120 H320 z" fill="#2A3548"/><path d="M860 520 h20 v80 H860 z" fill="#00B4FF" opacity="0.85"/><path d="M540 460 h80 v20 H540 z" fill="#2A3548"/>
+  </g>
+  <rect x="48" y="48" width="8" height="64" fill="#00B4FF"/>
+  <text x="72" y="78" fill="#0B1220" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" letter-spacing="3">ASUS</text>
+  <text x="72" y="118" fill="#0B1220" font-family="Segoe UI, system-ui, sans-serif" font-size="26" font-weight="600">ASUS TUF Gaming Radeon RX 9070 XT 16GB</text>
+  <text x="72" y="152" fill="#8A93A5" font-family="Segoe UI, system-ui, sans-serif" font-size="18" letter-spacing="1.5">GPU-017 · Side</text>
+  <text x="1120" y="1148" text-anchor="end" fill="#8A93A5" font-family="Segoe UI, system-ui, sans-serif" font-size="14" letter-spacing="2">STRAVIX GEAR</text>
+</svg>

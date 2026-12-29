@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Kingston FURY Impact 16GB DDR4-3200 SODIMM">
+<defs><linearGradient id="bgg5074" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F2F4F7"/><stop offset="100%" stop-color="#E4E8EE"/></linearGradient>
+<radialGradient id="rg5075" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.28"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<radialGradient id="rg5076" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.32"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<filter id="shadow5077" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+<linearGradient id="lg5078" x1="0.587" y1="0.008" x2="0.413" y2="0.992"><stop offset="0%" stop-color="#608077" stop-opacity="1"/><stop offset="50%" stop-color="#0B3D2E" stop-opacity="1"/><stop offset="100%" stop-color="#082D22" stop-opacity="1"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#bgg5074)"/>
+<ellipse cx="600" cy="940" rx="211.60000000000002" ry="36.800000000000004" fill="url(#rg5076)" filter="url(#shadow5077)"/>
+<g transform="translate(600 600) scale(0.92) skewY(-3) translate(-600 -600)"><rect x="470.0" y="580.0" width="260" height="40" rx="4" fill="url(#lg5078)" stroke="#051E17" stroke-width="2"/><rect x="480.0" y="588.0" width="22" height="24" fill="#1B1F27" rx="2"/><rect x="510.0" y="588.0" width="22" height="24" fill="#1B1F27" rx="2"/><rect x="540.0" y="588.0" width="22" height="24" fill="#1B1F27" rx="2"/><rect x="570.0" y="588.0" width="22" height="24" fill="#1B1F27" rx="2"/><rect x="600.0" y="588.0" width="22" height="24" fill="#1B1F27" rx="2"/><rect x="630.0" y="588.0" width="22" height="24" fill="#1B1F27" rx="2"/><rect x="660.0" y="588.0" width="22" height="24" fill="#1B1F27" rx="2"/><rect x="690.0" y="588.0" width="22" height="24" fill="#1B1F27" rx="2"/><rect x="480.0" y="592.0" width="240" height="16.0" fill="#6D2E8C" opacity="0.15"/></g>
+</svg>

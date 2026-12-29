@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Razer Gigantus V2 XXL Gaming Mouse Mat">
+<defs><linearGradient id="bgg4438" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F7F3EE"/><stop offset="100%" stop-color="#ECE4D9"/></linearGradient>
+<radialGradient id="rg4439" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.28"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<radialGradient id="rg4440" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.32"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<filter id="shadow4441" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+<linearGradient id="lg4442" x1="0.587" y1="0.008" x2="0.413" y2="0.992"><stop offset="0%" stop-color="#66686D" stop-opacity="1"/><stop offset="50%" stop-color="#15181F" stop-opacity="1"/><stop offset="100%" stop-color="#0F1217" stop-opacity="1"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#bgg4438)"/>
+<ellipse cx="600" cy="940" rx="188.6" ry="32.8" fill="url(#rg4440)" filter="url(#shadow4441)"/>
+<g transform="translate(620 600) scale(0.82) skewY(9) translate(-600 -600)"><rect x="290.0" y="390.0" width="620" height="420" rx="24" fill="url(#lg4442)" stroke="#0A0C0F" stroke-width="2"/><rect x="300.0" y="400.0" width="600" height="400" rx="18" fill="none" stroke="#2A2F3A" stroke-width="3" stroke-dasharray="6 6"/><rect x="290.0" y="784.0" width="620" height="14" fill="#44D62C" opacity="0.8"/><defs><linearGradient id="hl4443" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.12"/><stop offset="55%" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs><rect x="290.0" y="390.0" width="620" height="168.0" rx="24" fill="url(#hl4443)"/></g>
+</svg>

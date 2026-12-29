@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Kingston FURY Beast 16GB (2x8GB) DDR4-3200">
+<defs><linearGradient id="bgg5004" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F7F3EE"/><stop offset="100%" stop-color="#ECE4D9"/></linearGradient>
+<radialGradient id="rg5005" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.28"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<radialGradient id="rg5006" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.32"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<filter id="shadow5007" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+<linearGradient id="lg5008" x1="0.500" y1="0.000" x2="0.500" y2="1.000"><stop offset="0%" stop-color="#608077" stop-opacity="1"/><stop offset="50%" stop-color="#0B3D2E" stop-opacity="1"/><stop offset="100%" stop-color="#082D22" stop-opacity="1"/></linearGradient>
+<linearGradient id="lg5009" x1="0.544" y1="0.002" x2="0.456" y2="0.998"><stop offset="0%" stop-color="#C4ABD1" stop-opacity="1"/><stop offset="28%" stop-color="#824D9D" stop-opacity="1"/><stop offset="55%" stop-color="#62297E" stop-opacity="1"/><stop offset="80%" stop-color="#411B54" stop-opacity="1"/><stop offset="100%" stop-color="#31143E" stop-opacity="1"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#bgg5004)"/>
+<ellipse cx="600" cy="940" rx="188.6" ry="32.8" fill="url(#rg5006)" filter="url(#shadow5007)"/>
+<g transform="translate(620 600) scale(0.82) skewY(9) translate(-600 -600)"><rect x="567.0" y="370.0" width="66.0" height="460" rx="4" fill="url(#lg5008)" stroke="#051E17" stroke-width="2"/><rect x="545.0" y="393.0" width="110" height="414.0" rx="10" fill="url(#lg5009)" stroke="#361746" stroke-width="2"/><rect x="583.5" y="761.0" width="33.0" height="13.799999999999999" fill="#0B1220"/><rect x="561.5" y="406.8" width="77.0" height="13.799999999999999" fill="#8CE9FF" opacity="0.8"/><defs><linearGradient id="hl5010" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.4"/><stop offset="55%" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs><rect x="545.0" y="370.0" width="110" height="460" rx="10" fill="url(#hl5010)"/></g>
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Logitech Z313 2.1 Multimedia Speaker System">
+<defs><linearGradient id="bgg4408" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F2F4F7"/><stop offset="100%" stop-color="#E4E8EE"/></linearGradient>
+<radialGradient id="rg4409" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.28"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<radialGradient id="rg4410" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.32"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<filter id="shadow4411" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+<linearGradient id="lg4412" x1="0.587" y1="0.008" x2="0.413" y2="0.992"><stop offset="0%" stop-color="#6A6D72" stop-opacity="1"/><stop offset="50%" stop-color="#1B1F27" stop-opacity="1"/><stop offset="100%" stop-color="#14171D" stop-opacity="1"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#bgg4408)"/>
+<ellipse cx="600" cy="940" rx="230.0" ry="40.0" fill="url(#rg4410)" filter="url(#shadow4411)"/>
+<g transform="translate(600 600) scale(1.0) skewY(0) translate(-600 -600)"><rect x="490.0" y="410.0" width="220" height="380" rx="20" fill="url(#lg4412)" stroke="#0D0F13" stroke-width="2"/><circle cx="600" cy="524.0" r="70.4" fill="#0E131C" stroke="#2A2F3A" stroke-width="6"/><circle cx="600" cy="668.4000000000001" r="48.4" fill="#0E131C" stroke="#2A2F3A" stroke-width="6"/><circle cx="600" cy="524.0" r="22.0" fill="#00B8FC" opacity="0.8"/><circle cx="600" cy="759.6" r="5" fill="#00B8FC"/><defs><linearGradient id="hl4413" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.25"/><stop offset="55%" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs><rect x="490.0" y="410.0" width="220" height="380" rx="20" fill="url(#hl4413)"/></g>
+</svg>

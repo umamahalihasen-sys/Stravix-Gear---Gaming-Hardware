@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="372.0 252.0 600.0 600.0" role="img" aria-label="Xbox Wireless Controller">
+<defs><linearGradient id="bgg4642" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F2F4F7"/><stop offset="100%" stop-color="#E4E8EE"/></linearGradient>
+<radialGradient id="rg4643" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.28"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<radialGradient id="rg4644" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.32"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<filter id="shadow4645" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter></defs>
+<rect width="1200" height="1200" fill="url(#bgg4642)"/>
+<ellipse cx="600" cy="940" rx="310.5" ry="54.0" fill="url(#rg4644)" filter="url(#shadow4645)"/>
+<g transform="translate(600 600) scale(1.35) skewY(-2) translate(-600 -600)"><path d="M 456.0 470.0 h 288.0 q 120.0 0 120.0 104.0 q 0 156.0 -86.39999999999999 156.0 q -48.0 0 -67.2 -65.0 h -134.4 q -19.2 65.0 -67.2 65.0 q -86.39999999999999 0 -86.39999999999999 -156.0 q 0 -104.0 120.0 -104.0 z" fill="#1B1F27" stroke="#0C630C" stroke-width="3"/><rect x="465.6" y="574.0" width="48.0" height="14.399999999999999" fill="#C7CCD4"/><rect x="482.4" y="555.8" width="14.399999999999999" height="48.0" fill="#C7CCD4"/><circle cx="542.4" cy="548.0" r="28.799999999999997" fill="#2A2F3A"/><circle cx="657.6" cy="600.0" r="28.799999999999997" fill="#2A2F3A"/><circle cx="734.4000000000001" cy="548.0" r="12.0" fill="#107C10"/><circle cx="763.2" cy="548.0" r="12.0" fill="#107C10"/><circle cx="734.4000000000001" cy="576.8" r="12.0" fill="#107C10"/><circle cx="763.2" cy="576.8" r="12.0" fill="#107C10"/><circle cx="600" cy="613.0" r="14" fill="#107C10" opacity="0.8"/></g>
+</svg>

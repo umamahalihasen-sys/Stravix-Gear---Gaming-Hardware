@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="372.0 252.0 600.0 600.0" role="img" aria-label="Razer DeathAdder V3 HyperSpeed Wireless Gaming Mouse">
+<defs><linearGradient id="bgg4465" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F2F4F7"/><stop offset="100%" stop-color="#E4E8EE"/></linearGradient>
+<radialGradient id="rg4466" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.28"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<radialGradient id="rg4467" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.32"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<filter id="shadow4468" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter></defs>
+<rect width="1200" height="1200" fill="url(#bgg4465)"/>
+<ellipse cx="600" cy="940" rx="310.5" ry="54.0" fill="url(#rg4467)" filter="url(#shadow4468)"/>
+<g transform="translate(600 600) scale(1.35) skewY(-2) translate(-600 -600)"><path d="M 600.0 430.0 C 710.0 430.0 710.0 600.0 688.0 685.0 C 666.0 770.0 534.0 770.0 512.0 685.0 C 490.0 600.0 490.0 430.0 600.0 430.0 Z" fill="#44D62C" stroke="#2F951E" stroke-width="3"/><line x1="600" y1="440.0" x2="600" y2="617.0" stroke="#28801A" stroke-width="2" opacity="0.6"/><rect x="590" y="470.8" width="20" height="36" rx="8" fill="#15181F"/><defs><linearGradient id="hl4469" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.4"/><stop offset="55%" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs><rect x="490.0" y="430.0" width="220" height="204.0" rx="110.0" fill="url(#hl4469)"/></g>
+</svg>

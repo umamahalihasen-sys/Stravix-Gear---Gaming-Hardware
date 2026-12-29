@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="TP-Link Deco M5 Mesh Wi-Fi System (3-Pack)">
+<defs><linearGradient id="bgg4316" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F2F4F7"/><stop offset="100%" stop-color="#E4E8EE"/></linearGradient>
+<radialGradient id="rg4317" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.28"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<radialGradient id="rg4318" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0B1220" stop-opacity="0.32"/><stop offset="100%" stop-color="#0B1220" stop-opacity="0"/></radialGradient>
+<filter id="shadow4319" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+<linearGradient id="lg4320" x1="0.587" y1="0.008" x2="0.413" y2="0.992"><stop offset="0%" stop-color="#F6F7F9" stop-opacity="1"/><stop offset="50%" stop-color="#F2F4F7" stop-opacity="1"/><stop offset="100%" stop-color="#B5B7B9" stop-opacity="1"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#bgg4316)"/>
+<ellipse cx="600" cy="940" rx="230.0" ry="40.0" fill="url(#rg4318)" filter="url(#shadow4319)"/>
+<g transform="translate(600 600) scale(1.0) skewY(0) translate(-600 -600)"><rect x="515.0" y="460.0" width="170" height="280" rx="40" fill="url(#lg4320)" stroke="#797A7B" stroke-width="2"/><rect x="515.0" y="577.6" width="170" height="28.0" fill="#4ACBD6" opacity="0.7"/><circle cx="600" cy="516.0" r="6" fill="#4ACBD6"/><defs><linearGradient id="hl4321" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="55%" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs><rect x="515.0" y="460.0" width="170" height="280" rx="40" fill="url(#hl4321)"/></g>
+</svg>
