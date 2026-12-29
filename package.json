@@ -9,6 +9,7 @@
     "typecheck": "tsc --noEmit",
     "db:roles": "tsx scripts/initialize-roles.ts",
     "admin:provision": "tsx scripts/provision-admin.ts",
+    "catalogue:sample": "tsx scripts/seed-sample-products.ts",
     "catalogue:images": "node scripts/generate-product-images.mjs && npx tsx scripts/attach-catalogue-images.ts",
     "images:attach-local": "tsx scripts/attach-local-images.ts"
   },

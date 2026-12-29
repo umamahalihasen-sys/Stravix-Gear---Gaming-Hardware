@@ -197,7 +197,7 @@ export async function getProductBySlug(slug: string) {
   const displayImages =
     images.length === 0 || images.every((image) => isGeneratedProductImage(image.image_url))
       ? product.image
-        ? [{ image_url: product.image, alt_text: `Representative ${product.category ?? "hardware"} image` }]
+        ? [{ image_url: product.image, alt_text: `Illustrative ${product.category ?? "hardware"} photo; not the exact product model` }]
         : images
       : images;
   return { product, images: displayImages, specs, stores, reviews, related: related.map(withDemoProductImage) };

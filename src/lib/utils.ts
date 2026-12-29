@@ -3,7 +3,7 @@ export const COMPANY = {
   legal: "Stravix Technologies",
   tagline: "Precision gaming hardware, delivered islandwide.",
   phone: "+94 11 234 5678",
-  whatsapp: "94771234567",
+  whatsapp: "94786123764",
   email: "sales@stravixgear.lk",
   address: "No. 128, Galle Road, Colombo 03, Sri Lanka",
   hours: "Mon–Sat 9:30 AM – 7:00 PM · Sun 10:00 AM – 4:00 PM",
