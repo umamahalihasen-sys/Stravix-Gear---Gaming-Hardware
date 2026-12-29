@@ -5,6 +5,7 @@ import * as S from "./schema";
 import { CATS, BRANDS, BRAND_DOMAINS, CONTENT, DESC } from "./seed-data";
 import { PRODUCTS } from "./seed-products";
 import { CAT_IMG, imagesFor, logoFor } from "./seed-images";
+import { ROLE_DEFINITIONS } from "./role-definitions";
 
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const daysAgo = (n: number) => new Date(Date.now() - n * 86400_000);
@@ -69,6 +70,10 @@ const PICKUP_CHAINS = ["pending", "confirmed", "processing", "ready_for_pickup",
 const COURIERS = ["Domex", "Webxpress", "SL Post Express"];
 
 export async function seedIfEmpty() {
+  if (process.env.NODE_ENV === "production") {
+    throw new Error("The full demo seed is disabled in production.");
+  }
+
   await db.transaction(async (tx) => {
     await tx.execute(sql`select pg_advisory_xact_lock(777001)`);
     const [{ n }] = (await tx.execute(sql`select count(*)::int as n from roles`)).rows as { n: number }[];
@@ -76,11 +81,7 @@ export async function seedIfEmpty() {
     console.log("[seed] Seeding Stravix Gear demo data…");
 
     // ── Roles ──
-    const roleDefs: [string, string][] = [
-      ["customer", "Shopper"], ["administrator", "Full system access"], ["inventory_manager", "Stock, suppliers & transfers"],
-      ["sales_manager", "Orders, quotations & promotions"], ["support_officer", "Tickets & warranty"], ["cashier", "Showroom POS"],
-    ];
-    const roleRows = await tx.insert(S.roles).values(roleDefs.map(([name, description]) => ({ name, description }))).returning();
+    const roleRows = await tx.insert(S.roles).values(ROLE_DEFINITIONS).returning();
     const roleId = (nm: string) => roleRows.find((r) => r.name === nm)!.id;
 
     // ── Stores ──

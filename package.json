@@ -7,6 +7,8 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
+    "db:roles": "tsx scripts/initialize-roles.ts",
+    "admin:provision": "tsx scripts/provision-admin.ts",
     "catalogue:images": "node scripts/generate-product-images.mjs && npx tsx scripts/attach-catalogue-images.ts",
     "images:attach-local": "tsx scripts/attach-local-images.ts"
   },
@@ -26,6 +28,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@next/env": "16.4.6",
     "@tailwindcss/postcss": "4.1.17",
     "@types/node": "22.19.15",
     "@types/pg": "8.18.0",
@@ -37,6 +40,7 @@
     "eslint-config-next": "16.4.6",
     "postcss": "8.5.23",
     "tailwindcss": "4.1.17",
+    "tsx": "^4.23.16",
     "typescript": "5.9.3"
   }
 }

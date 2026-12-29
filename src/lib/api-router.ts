@@ -16,6 +16,7 @@ import {
   createSession,
   destroySession,
   getUserRoles,
+  passwordSchema,
 } from "@/lib/auth";
 import { slugify, toCsv, ORDER_STATUSES, WARRANTY_STATUSES, ROLE_NAMES } from "@/lib/utils";
 import { code } from "@/lib/ids";
@@ -73,12 +74,7 @@ const on = (m: string, pattern: string, h: Handler) => routes.push({ m, parts: p
 const uuid = z.string().uuid();
 const email = z.string().trim().toLowerCase().email().max(255);
 const phone = z.string().trim().min(7).max(20).regex(/^[+\d\s()-]+$/, "Invalid phone number");
-const password = z
-  .string()
-  .min(8, "Password must be at least 8 characters")
-  .max(100)
-  .regex(/[A-Za-z]/, "Password needs a letter")
-  .regex(/\d/, "Password needs a number");
+const password = passwordSchema;
 const money = z.coerce.number().min(0).max(100000000);
 const sess = async () => await getSession();
 
@@ -97,12 +93,19 @@ on("POST", "auth/register", async ({ body, ip }) => {
   const token = randomBytes(24).toString("hex");
   const passwordHash = await hashPassword(d.password);
   const u = await db.transaction(async (tx) => {
+    const [role] = await tx.select().from(S.roles).where(eq(S.roles.name, "customer"));
+    if (!role) {
+      throw new HttpError(
+        503,
+        "Customer registration is temporarily unavailable because the customer role is not initialized.",
+      );
+    }
+
     const [created] = await tx
       .insert(S.users)
       .values({ fullName: d.fullName, email: d.email, phone: d.phone, passwordHash })
       .returning();
-    const [role] = await tx.select().from(S.roles).where(eq(S.roles.name, "customer"));
-    if (role) await tx.insert(S.userRoles).values({ userId: created.id, roleId: role.id });
+    await tx.insert(S.userRoles).values({ userId: created.id, roleId: role.id });
     await tx.insert(S.authTokens).values({
       userId: created.id,
       type: "verify",

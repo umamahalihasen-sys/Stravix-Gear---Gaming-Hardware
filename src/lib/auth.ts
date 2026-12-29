@@ -2,19 +2,18 @@ import "server-only";
 import { cache } from "react";
 import { cookies } from "next/headers";
 import { SignJWT, jwtVerify } from "jose";
-import bcrypt from "bcryptjs";
 import { eq, and, isNull } from "drizzle-orm";
 import { db } from "@/db";
 import { users, roles, userRoles } from "@/db/schema";
 import { getAuthSecret } from "./secrets";
 import { canAccess } from "./utils";
+import { hashPassword, verifyPassword } from "./password";
+
+export { hashPassword, verifyPassword, passwordSchema } from "./password";
 
 const COOKIE = "sg_session";
 
 export type SessionUser = { id: string; fullName: string; email: string; phone: string | null; roles: string[] };
-
-export const hashPassword = (p: string) => bcrypt.hash(p, 12);
-export const verifyPassword = (p: string, h: string) => bcrypt.compare(p, h);
 
 export async function createSession(userId: string) {
   const token = await new SignJWT({ uid: userId })
